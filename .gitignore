@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local run artifacts
+*.log
+q.txt
+cx_closed*.png
+toast*.png
+confirm*.png
+marked*.png
+_old_backup/
+output/
+.cxtools/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
